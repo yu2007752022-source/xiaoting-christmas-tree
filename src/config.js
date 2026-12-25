@@ -2,7 +2,7 @@
  * 个性化配置入口：
  * 1. 默认配色与文案在 DEFAULT_CONFIG 里修改
  * 2. 专属暗号短链在 RECIPIENTS 里增删：访问 ?for=代号 即可命中专属配色、文案与星河悄悄话
- * 3. 也支持 URL 参数覆盖：?theme=lavender&to=小星&title=自定义文案&wish=星河悄悄话&sign=风屿
+ * 3. 也支持 URL 参数覆盖：?theme=lavender&to=小星&title=自定义文案&wish=星河悄悄话&sign=署名
  */
 export const THEMES = Object.freeze({
   classic: {
@@ -208,7 +208,7 @@ export const THEMES = Object.freeze({
 
 export const DEFAULT_CONFIG = Object.freeze({
   theme: 'classic',
-  signature: '风屿',
+  signature: '',
   recipient: '',
   greetingName: '',
   gateHeadline: '雪落成冬，树亮成星，愿你平安顺遂',
