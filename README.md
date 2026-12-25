@@ -1,4 +1,4 @@
-> 本部署版基于 [zuanw-39o/Christmas-tree](https://github.com/zuanw-39o/Christmas-tree) 修改：默认经典极光主题、显示代码面板，并把粒子祝福改成「Merry Christmas 小婷」。
+> 本部署版基于 [zuanw-39o/Christmas-tree](https://github.com/zuanw-39o/Christmas-tree) 修改：默认经典极光主题、显示代码面板。
 
 # Christmas-tree (`noel.js`)
 

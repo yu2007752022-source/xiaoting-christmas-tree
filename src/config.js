@@ -210,7 +210,7 @@ export const DEFAULT_CONFIG = Object.freeze({
   theme: 'classic',
   signature: '风屿',
   recipient: '',
-  greetingName: '小婷',
+  greetingName: '',
   gateHeadline: '雪落成冬，树亮成星，愿你平安顺遂',
   gateButtonText: '点亮',
   burstWish: '岁岁无虞，长安常乐，祝你祝我祝我们',
