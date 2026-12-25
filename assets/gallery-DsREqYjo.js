@@ -1,4 +1,4 @@
-import{D as c}from"./config-lcQn3b7M.js";import{g as m}from"./index-BbxgQ0XU.js";document.title="八种颜色的冬天 · "+c.signature;document.documentElement.lang="zh-CN";const n=document.querySelector("#app");n.className="winter";n.innerHTML=`
+import{D as c}from"./config-B9G1SIuw.js";import{g as m}from"./index-CBXoAAAy.js";document.title="八种颜色的冬天 · "+c.signature;document.documentElement.lang="zh-CN";const n=document.querySelector("#app");n.className="winter";n.innerHTML=`
   <div class="winter-sky" aria-hidden="true"><div class="winter-snow"></div></div>
   <main>
     <header>
